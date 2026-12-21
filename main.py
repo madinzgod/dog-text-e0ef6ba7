@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "update: the squirrel is back on the fence. i have filed this under "
-    "emergencies. your left shoe is in the yard. unrelated. probably."
+    "come home. the cat is in your chair like she pays rent and "
+    "honestly her confidence is starting to work on me."
 )
 
 

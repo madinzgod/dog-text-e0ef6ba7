@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "saw you on the doorbell cam pretending not to hear me. "
-    "bold. i have your shoe and a list of demands."
+    "good news: i protected the house from the vacuum, the mailman, "
+    "and your sandwich. bad news: only two of those are still here."
 )
 
 

@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "you said back in five at 9:04. it is 9:11. i have aged. "
-    "the couch cushion has been notified."
+    "saw you on the doorbell cam pretending not to hear me. "
+    "bold. i have your shoe and a list of demands."
 )
 
 

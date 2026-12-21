@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "come home. the cat is in your chair like she pays rent and "
-    "honestly her confidence is starting to work on me."
+    "you said back in five at 9:04. it is 9:11. i have aged. "
+    "the couch cushion has been notified."
 )
 
 

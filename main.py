@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "good news: i protected the house from the vacuum, the mailman, "
-    "and your sandwich. bad news: only two of those are still here."
+    "update: vacuum defeated. mailman repelled. your sandwich is "
+    "gone. let's focus on the two wins."
 )
 
 
